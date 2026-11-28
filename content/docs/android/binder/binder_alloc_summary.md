@@ -11,7 +11,7 @@ weight: 4
 # bookIcon: ''
 ---
 
-# Binder 内存分配器（binder_alloc）流程总结
+## Binder 内存分配器（binder_alloc）流程总结
 
 ## 核心数据结构关系
 

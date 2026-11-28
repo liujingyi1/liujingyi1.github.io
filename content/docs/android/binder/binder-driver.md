@@ -11,7 +11,7 @@ weight: 3
 # bookIcon: ''
 ---
 
-# 第二章 Binder驱动
+## 第二章 Binder驱动
 
 先从驱动端讲起，先了解驱动提供了什么能力，然后在了解native层如何使用这些能力。以下都基于Android内核源码的android15-6.6分支。
 

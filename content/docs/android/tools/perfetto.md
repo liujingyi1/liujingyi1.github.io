@@ -4,8 +4,7 @@ weight: 80
 ---
 
 
-使用Perfetto命令方式
-=====
+## 使用Perfetto命令方式
 
 ### 示例命令
 

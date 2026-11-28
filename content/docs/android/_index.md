@@ -8,7 +8,6 @@ bookComments: true
 bookSearchExclude: false
 ---
 
-# 
 
 关于Android，目前想总结的是比较核心的一些模块，比如显示系统、Input系统、还有Binder等。关于Binder，对于Android为什么要做一个这样的进程通信机制，以及Binder为什么适配于Android系统，和Binder实现用到的策略、设计模式、思想等方面去做总结。 
 

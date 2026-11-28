@@ -12,7 +12,7 @@ weight: 6
 ---
 
 
-# Android Binder C++ 框架核心类：BBinder、BpBinder、BnInterface 与 BpInterface
+## Android Binder C++ 框架核心类：BBinder、BpBinder、BnInterface 与 BpInterface
 
 在 Android 的 Binder C++ 框架中，`BBinder`、`BpBinder`、`BnInterface` 和 `BpInterface` 是核心类。下面按层次介绍它们的角色、区别和联系。
 

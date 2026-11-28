@@ -1,79 +1,34 @@
 ---
-title: ""
-layout: landing
+title: JINYIL DOC
+layout: hextra-home
 ---
 
-<div class="book-hero">
+{{< hextra/hero-badge >}}
+  <div class="hx:w-2 hx:h-2 hx:rounded-full hx:bg-primary-400"></div>
+  <span>Android · Linux · 系统底层笔记</span>
+{{< /hextra/hero-badge >}}
 
-# JINGYI DOC {anchor=false}
-About android and linux technology
-
-[{{< badge style="default" title="License" value="MIT" >}}](https://github.com/alex-shpak/hugo-book/blob/main/LICENSE)
-
-<!--<iframe src="https://asciinema.org/a/e8bNi9pRnohR5y7Oi1qpZwSXd" id="asciicast-iframe-AbCdEfGh123456" scrolling="no" style="width: 50%; overflow: hidden;" allowfullscreen="true"></iframe> -->
-
-<!--margin-left: 1vw; -->
-
-<div style="max-width: 600px; ">
-{{< asciinema
-  cast="https://asciinema.org/a/e8bNi9pRnohR5y7Oi1qpZwSXd.cast"
-  loop=true
-  autoplay=true
-  speed=1.5 >}}
+<div class="hx:mt-6 hx:mb-6">
+{{< hextra/hero-headline >}}
+  JINYIL DOC
+{{< /hextra/hero-headline >}}
 </div>
 
-{{<button href="/docs/">}}Explore{{</button>}}
-
+<div class="hx:mb-12">
+{{< hextra/hero-subtitle >}}
+  Android、Linux 内核与系统工具的阅读笔记<br class="hx:sm:block hx:hidden" />从源码到设计思想，记录知其所以然的过程
+{{< /hextra/hero-subtitle >}}
 </div>
 
-<!--
-{{% columns %}}
-- ## What Hugo-Book Theme Is
-  Hugo book theme is primarily designed to create technical documentation sites that are easy to read, write, navigate and maintain. It is an attempt to create a sustainable web project.
+<div class="hx:mb-6">
+{{< hextra/hero-button text="开始阅读文档" link="docs" >}}
+</div>
 
-- ## What Hugo-Book Theme Is Not
-  Book theme is not trying to implement all features but to create a starting point. It is mostly feature complete and gets updated and improved to stay relevant with Hugo and modern web.
-{{% /columns %}}
+<div class="hx:mt-12"></div>
 
-
-{{% columns %}}
-- {{< card >}}
-  ## Probably fast
-  Build on Hugo static site generator. "The world’s fastest framework for building websites".
-  {{< /card >}}
-
-- {{< card >}}
-  ## 50% JS free
-  All important features are working even with JavaScript disabled in browser, including interactive shortcodes.
-  {{< /card >}}
-
-- {{< card >}}
-  ## Minimalistic
-  For real, it is very minimalistic, black on white. No extra tools are needed to build the site, only Hugo. No heavy JS or CSS frameworks included.
-  {{< /card >}}
-{{% /columns %}}
-
-{{% columns %}}
-- {{< card >}}
-  ### Shortcodes
-  Pretty good shortcodes are included to enhance markup files:
-  [Columns](/docs/shortcodes/columns/),
-  [Cards](/docs/shortcodes/experimental/cards/),
-  [Tabs](/docs/shortcodes/tabs/),
-  [Images](/docs/shortcodes/experimental/images/),
-  [Asciinema](/docs/shortcodes/experimental/asciinema/),
-  [KaTex](/docs/shortcodes/katex/),
-  [Mermaid](/docs/shortcodes/mermaid/) and others.
-  {{< /card >}}
-
-- {{< card >}}
-  ### Even more
-  Do people actually read these? I thought it was just a visual filler. But there is full-text search and multi-language support.
-  {{< /card >}}
-
-- {{< card >}}
-  ### Made to be extendable
-  There are multiple points to inject own styles and templates to make your documentation your own.
-  {{< /card >}}
-{{% /columns %}}
--->
+{{< hextra/feature-grid >}}
+  {{< hextra/feature-card title="Android 系统" subtitle="Binder、ashmem、Framework 与调试工具" icon="device-mobile" link="/docs/android/" >}}
+  {{< hextra/feature-card title="Linux 内核" subtitle="VFS、spinlock 与内核源码阅读" icon="server" link="/docs/linux/" >}}
+  {{< hextra/feature-card title="Rust" subtitle="系统编程语言与内核中的 Rust" icon="code" link="/docs/rust/" >}}
+  {{< hextra/feature-card title="博客" subtitle="零散的技术思考与问题记录" icon="pencil" link="/posts/" >}}
+{{< /hextra/feature-grid >}}
