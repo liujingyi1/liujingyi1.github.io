@@ -1,0 +1,13 @@
+/*
+  大屏加宽：
+  - 默认保持 80rem（正文约 768px），适合笔记本/平板；
+  - ≥1600px 时外壳放宽到 96rem（正文约 1024px），减少两侧留白；
+  - 导航栏和页脚同步放宽，避免比正文窄。
+*/
+@media (min-width: 1600px) {
+  :root {
+    --hextra-max-page-width: 96rem;
+    --hextra-max-navbar-width: 96rem;
+    --hextra-max-footer-width: 96rem;
+  }
+}
