@@ -111,5 +111,5 @@ copyright = "© JINYIL DOC · CC BY 4.0"
     enable = false
 
   [params.editURL]
-    enable = true
+    enable = false
     base = "https://github.com/liujingyi1/liujingyi1.github.io/edit/main/content"
