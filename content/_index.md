@@ -16,7 +16,7 @@ layout: hextra-home
 
 <div class="hx:mb-12">
 {{< hextra/hero-subtitle >}}
-  Android、Linux 内核与系统工具的阅读笔记<br class="hx:sm:block hx:hidden" />从源码到设计思想，记录知其所以然的过程
+  Android、Linux 内核与系统工具的阅读笔记<br class="hx:sm:block hx:hidden" />从源码到设计思想，记录其过程
 {{< /hextra/hero-subtitle >}}
 </div>
 
